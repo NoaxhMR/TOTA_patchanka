@@ -1,0 +1,163 @@
+music_station = "TOTA_patchanka_radio"
+
+music = {
+    song = "abran_los_ojos"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "aldemaro_en_su_camaro"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "alegria"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "ana"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "bajan"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "chachita"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "elementales_leches"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "esperar_pra_ver"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "hermana"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "hipercandombe"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "la_casa_del_hombre"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "lotus72d"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "manha"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "melting_pot"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "nadie_en_especial"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "no_necesito_pensar"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "ode_to_joy"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "ojos_tristes"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "onsta_la_yerbita"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "oye_como_va"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "rio_manzanares"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "seville"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "sob_o_sol_de_sata"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "takirari_del_puerto"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "tudo_que_voce_podia_ser"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "voce_pode_ir_alem"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+
+
+
+
+
