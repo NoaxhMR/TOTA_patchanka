@@ -25,7 +25,19 @@ music = {
     }
 }
 music = {
+    song = "ando_meio_desligado"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
     song = "bajan"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "brasilian_skies"
     chance = {
       modifier = { factor = 1 }
     }
@@ -44,6 +56,12 @@ music = {
 }
 music = {
     song = "esperar_pra_ver"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "estrelar"
     chance = {
       modifier = { factor = 1 }
     }
@@ -103,6 +121,12 @@ music = {
     }
 }
 music = {
+    song = "oh_tengo_suerte"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
     song = "ojos_tristes"
     chance = {
       modifier = { factor = 1 }
@@ -121,7 +145,19 @@ music = {
     }
 }
 music = {
+    song = "poxa"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
     song = "rio_manzanares"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "seguir_viviendo_sin_tu_amor"
     chance = {
       modifier = { factor = 1 }
     }
@@ -139,6 +175,18 @@ music = {
     }
 }
 music = {
+    song = "summertime"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "tabu"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
     song = "takirari_del_puerto"
     chance = {
       modifier = { factor = 1 }
@@ -146,6 +194,12 @@ music = {
 }
 music = {
     song = "tudo_que_voce_podia_ser"
+    chance = {
+      modifier = { factor = 1 }
+    }
+}
+music = {
+    song = "vai_vai_vai"
     chance = {
       modifier = { factor = 1 }
     }

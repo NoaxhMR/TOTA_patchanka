@@ -128,8 +128,56 @@ music = {
     file = "voce_pode_ir_alem.ogg"
 	
 }
-
-
+music = {
+    name = "oh_tengo_suerte"
+    file = "oh_tengo_suerte.ogg"
+	
+}
+music = {
+    name = "vai_vai_vai"
+    file = "vai_vai_vai.ogg"
+	
+}
+music = {
+    name = "poxa"
+    file = "poxa.ogg"
+	
+}
+music = {
+    name = "tabu"
+    file = "tabu.ogg"
+	
+}
+music = {
+    name = "summertime"
+    file = "summertime.ogg"
+	
+}
+music = {
+    name = "estrelar"
+    file = "estrelar.ogg"
+	
+}
+music = {
+    name = "brasilian_skies"
+    file = "brasilian_skies.ogg"
+	
+}
+music = {
+    name = "ando_meio_desligado"
+    file = "ando_meio_desligado.ogg"
+	
+}
+music = {
+    name = "la_muerte_de_mi_hermano"
+    file = "la_muerte_de_mi_hermano.ogg"
+	
+}
+music = {
+    name = "seguir_viviendo_sin_tu_amor"
+    file = "seguir_viviendo_sin_tu_amor.ogg"
+	
+}
 
 
 
