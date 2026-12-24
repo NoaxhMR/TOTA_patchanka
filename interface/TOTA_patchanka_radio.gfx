@@ -1,0 +1,7 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_TOTA_patchanka_radio_album_art"
+		texturefile = "gfx//TOTA_patchanka_album_art.dds"
+		noOfFrames = 2
+	}
+}
